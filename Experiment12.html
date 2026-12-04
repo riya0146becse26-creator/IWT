@@ -1,0 +1,200 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Profile - Chitkara University</title>
+
+    <style>
+
+        /* Universal Selector */
+        * {
+            box-sizing: border-box;
+        }
+
+        /* Element Selector */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef2f7;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            color: darkblue;
+            text-align: center;
+        }
+
+        p {
+            color: #333;
+            font-size: 16px;
+        }
+
+        /* Class Selector */
+        .profile-card {
+            width: 350px;
+            height: auto;
+            background-color: white;
+            margin: 30px auto;
+            padding: 20px;
+            border: 2px solid #24558f;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px
+                        rgba(0, 0, 0, 0.15);
+        }
+
+        .profile-image {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            display: block;
+            margin: 10px auto;
+            border: 3px solid #24558f;
+            object-fit: cover;
+        }
+
+        .details {
+            background-color: #eaf2ff;
+            padding: 10px;
+            margin-top: 10px;
+            border-radius: 5px;
+        }
+
+        /* ID Selector */
+        #student-name {
+            color: #173b70;
+            text-align: center;
+            font-size: 24px;
+        }
+
+        #student-id {
+            text-align: center;
+            font-weight: bold;
+            color: #555;
+        }
+
+        /* Attribute Selector */
+        input[type="email"] {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #777;
+            border-radius: 5px;
+        }
+
+        a[target="_blank"] {
+            color: blue;
+            text-decoration: none;
+        }
+
+        a[target="_blank"]:hover {
+            text-decoration: underline;
+        }
+
+        /* Button Styling */
+        .profile-button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 15px;
+            background-color: #24558f;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .profile-button:hover {
+            background-color: #173b70;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 15px;
+            color: #555;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Chitkara University - Student Profile</h1>
+    </header>
+
+    <main>
+
+        <!-- Student Profile Card -->
+        <section class="profile-card">
+
+            <!-- Student Image -->
+            <img src="student.jpg"
+                 alt="Student profile photograph"
+                 class="profile-image">
+
+            <!-- ID Selector -->
+            <h2 id="student-name">Riya Gupta</h2>
+
+            <p id="student-id">Student ID: 2610990146</p>
+
+            <hr>
+
+            <!-- Student Details -->
+            <div class="details">
+
+                <h3>Personal Information</h3>
+
+                <p><strong>Course:</strong>B.E</p>
+
+                <p><strong>Year:</strong> First Year</p>
+
+                <p><strong>Department:</strong>
+                    Computer Science</p>
+
+                <p><strong>Age:</strong> 19 Years</p>
+
+            </div>
+
+            <!-- Contact Details -->
+            <div class="details">
+
+                <h3>Contact Information</h3>
+
+                <p><strong>Email Address:</strong></p>
+
+                <input type="email"
+                       value="riya0146.becse26@chitkara.edu.in"
+                       readonly
+                       aria-label="Student email address">
+
+                <p><strong>Phone:</strong> 6280100905</p>
+
+            </div>
+
+            <!-- Attribute Selector Link -->
+            <p>
+                <strong>College Website:</strong>
+                <a href="chitkara.edu.in"
+                   target="_blank"
+                   rel="noopener">
+                    Visit Website
+                </a>
+            </p>
+
+            <button class="profile-button" type="button">
+                View Profile
+            </button>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Chitkara University All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
