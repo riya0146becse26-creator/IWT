@@ -1,0 +1,394 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ABC College - Student Portal</title>
+
+    <style>
+
+        /* Basic Page Styling */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Header */
+        header {
+            background-color: #173b70;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin-bottom: 5px;
+        }
+
+        /* Navigation Menu */
+        nav {
+            background-color: #24558f;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+            padding: 8px 12px;
+            display: inline-block;
+        }
+
+        nav a:hover {
+            background-color: #173b70;
+            border-radius: 5px;
+        }
+
+        /* Main Container */
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 25px auto;
+        }
+
+        /* Welcome Section */
+        .welcome {
+            background-color: white;
+            padding: 25px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        /* Dashboard Cards */
+        .dashboard {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-bottom: 25px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+
+        .card h3 {
+            color: #24558f;
+            margin-bottom: 10px;
+        }
+
+        /* Content Sections */
+        section {
+            background-color: white;
+            padding: 22px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+        }
+
+        section h2 {
+            color: #173b70;
+            margin-bottom: 15px;
+        }
+
+        /* Buttons */
+        button {
+            background-color: #24558f;
+            color: white;
+            padding: 10px 18px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background-color: #173b70;
+        }
+
+        /* Forms */
+        label {
+            display: block;
+            margin-top: 12px;
+            font-weight: bold;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 15px;
+        }
+
+        input:focus, select:focus, textarea:focus {
+            outline: 2px solid #80aee8;
+            border-color: #24558f;
+        }
+
+        /* Feedback Messages */
+        .message {
+            display: none;
+            padding: 12px;
+            margin-top: 12px;
+            border-radius: 5px;
+        }
+
+        .success {
+            background-color: #d4edda;
+            color: #155724;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #173b70;
+            color: white;
+            text-align: center;
+            padding: 18px;
+            margin-top: 30px;
+        }
+
+        /* Mobile Responsive Design */
+        @media (max-width: 600px) {
+
+            nav a {
+                display: block;
+                margin: 5px;
+            }
+
+            .container {
+                width: 95%;
+            }
+
+            header h1 {
+                font-size: 23px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>ABC College</h1>
+        <p>Student Information and Learning Portal</p>
+    </header>
+
+    <!-- Navigation Menu -->
+    <nav aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#courses">My Courses</a>
+        <a href="#notices">Notices</a>
+        <a href="#feedback">Feedback</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container">
+
+        <!-- Welcome Section -->
+        <section id="home" class="welcome">
+            <h2>Welcome, Student!</h2>
+            <p>
+                Welcome to your college student portal.
+                Access your courses, academic information,
+                college announcements and feedback forms
+                from one place.
+            </p>
+        </section>
+
+        <!-- Dashboard -->
+        <section id="dashboard">
+            <h2>Student Dashboard</h2>
+
+            <div class="dashboard">
+
+                <div class="card">
+                    <h3>My Courses</h3>
+                    <p>5 Active Courses</p>
+                    <button onclick="showMessage('You have 5 active courses.')">
+                        View Courses
+                    </button>
+                </div>
+
+                <div class="card">
+                    <h3>Attendance</h3>
+                    <p>85% Attendance</p>
+                    <button onclick="showMessage('Your attendance is 85%.')">
+                        View Attendance
+                    </button>
+                </div>
+
+                <div class="card">
+                    <h3>Assignments</h3>
+                    <p>3 Pending Assignments</p>
+                    <button onclick="showMessage('You have 3 pending assignments.')">
+                        View Assignments
+                    </button>
+                </div>
+
+            </div>
+
+            <div id="dashboardMessage"
+                 class="message success"
+                 role="status"
+                 aria-live="polite">
+            </div>
+        </section>
+
+        <!-- Courses Section -->
+        <section id="courses">
+            <h2>My Courses</h2>
+
+            <ul>
+                <li>HTML and CSS</li>
+                <li>Python Programming</li>
+                <li>Database Management</li>
+                <li>Computer Networks</li>
+                <li>Operating Systems</li>
+            </ul>
+        </section>
+
+        <!-- Notices Section -->
+        <section id="notices">
+            <h2>Latest College Notices</h2>
+
+            <ul>
+                <li>Mid-term examinations begin on 15 December.</li>
+                <li>Annual college fest registration is open.</li>
+                <li>Submit pending assignments before the deadline.</li>
+            </ul>
+        </section>
+
+        <!-- Feedback Form -->
+        <section id="feedback">
+            <h2>Student Feedback Form</h2>
+
+            <form id="feedbackForm">
+
+                <label for="studentName">Student Name:</label>
+                <input type="text" id="studentName"
+                       placeholder="Enter your name"
+                       required minlength="3">
+
+                <label for="studentEmail">Email Address:</label>
+                <input type="email" id="studentEmail"
+                       placeholder="Enter your email"
+                       required>
+
+                <label for="rating">Rate Our Portal:</label>
+                <select id="rating" required>
+                    <option value="">Select Rating</option>
+                    <option value="Excellent">Excellent</option>
+                    <option value="Good">Good</option>
+                    <option value="Average">Average</option>
+                    <option value="Poor">Poor</option>
+                </select>
+
+                <label for="comments">Your Feedback:</label>
+                <textarea id="comments" rows="4"
+                          placeholder="Write your feedback..."
+                          required minlength="5"></textarea>
+
+                <button type="submit">Submit Feedback</button>
+                <button type="reset">Clear Form</button>
+
+            </form>
+
+            <div id="feedbackMessage"
+                 class="message success"
+                 role="status"
+                 aria-live="polite">
+            </div>
+
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <h2>Contact College Administration</h2>
+
+            <p>Email: abccollege@example.com</p>
+            <p>Phone: 9876543210</p>
+            <p>Address: Ludhiana, Punjab, India</p>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 ABC College Student Portal.</p>
+        <p>Designed for easy student access and learning.</p>
+    </footer>
+
+    <!-- JavaScript for Feedback Messages -->
+    <script>
+
+        function showMessage(message) {
+
+            let box = document.getElementById(
+                "dashboardMessage"
+            );
+
+            box.innerText = message;
+            box.style.display = "block";
+
+        }
+
+        // Feedback Form Submission
+        document.getElementById("feedbackForm")
+        .addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            let name = document.getElementById(
+                "studentName"
+            ).value;
+
+            let message = document.getElementById(
+                "feedbackMessage"
+            );
+
+            message.innerText =
+                "Thank you, " + name +
+                "! Your feedback has been submitted successfully.";
+
+            message.style.display = "block";
+
+            this.reset();
+
+        });
+
+        // Clear old feedback message when form is reset
+        document.getElementById("feedbackForm")
+        .addEventListener("reset", function() {
+
+            document.getElementById(
+                "feedbackMessage"
+            ).style.display = "none";
+
+        });
+
+    </script>
+
+</body>
+</html>
