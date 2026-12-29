@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Student Portal</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f5fa;
+        }
+
+        /* Navbar */
+        .navbar {
+            background-color: #183153;
+        }
+
+        .navbar-brand {
+            color: white !important;
+            font-weight: bold;
+            font-size: 24px;
+        }
+
+        /* Welcome Section */
+        .welcome {
+            background: linear-gradient(
+                120deg, #183153, #2878a5
+            );
+            color: white;
+            padding: 45px 20px;
+            border-radius: 12px;
+        }
+
+        /* Dashboard Cards */
+        .dashboard-card {
+            border: none;
+            border-radius: 12px;
+            transition: 0.3s;
+        }
+
+        .dashboard-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 15px
+                        rgba(0, 0, 0, 0.15);
+        }
+
+        .card-number {
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        /* Form Section */
+        .form-box {
+            background-color: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px
+                        rgba(0, 0, 0, 0.08);
+        }
+
+        /* Footer */
+        footer {
+            background-color: #183153;
+            color: white;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- RESPONSIVE NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+
+        <div class="container">
+
+            <a class="navbar-brand" href="#">
+                Student Portal
+            </a>
+
+            <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#mainNavbar">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse"
+                 id="mainNavbar">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link active"
+                           href="#">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link"
+                           href="#dashboard">Dashboard</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link"
+                           href="#courses">Courses</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link"
+                           href="#contact">Contact</a>
+                    </li>
+
+                </ul>
+
+                <button class="btn btn-warning ms-lg-3 mt-2 mt-lg-0">
+                    Login
+                </button>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- MAIN CONTAINER -->
+    <div class="container my-4">
+
+        <!-- WELCOME SECTION -->
+        <section class="welcome text-center mb-5">
+
+            <h1 class="fw-bold">
+                Welcome to Student Portal
+            </h1>
+
+            <p class="lead mb-0">
+                Manage your studies, courses
+                and academic activities in one place.
+            </p>
+
+        </section>
+
+
+        <!-- DASHBOARD SECTION -->
+        <section id="dashboard">
+
+            <h2 class="text-primary fw-bold mb-4">
+                Student Dashboard
+            </h2>
+
+            <div class="row g-4">
+
+                <!-- Card 1 -->
+                <div class="col-12 col-md-6 col-lg-4">
+
+                    <div class="card dashboard-card shadow-sm h-100">
+
+                        <div class="card-body text-center">
+
+                            <h5 class="card-title">
+                                Attendance
+                            </h5>
+
+                            <p class="card-number text-success">
+                                92%
+                            </p>
+
+                            <p class="text-secondary">
+                                Overall attendance
+                            </p>
+
+                            <button class="btn btn-success">
+                                View Details
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Card 2 -->
+                <div class="col-12 col-md-6 col-lg-4">
+
+                    <div class="card dashboard-card shadow-sm h-100">
+
+                        <div class="card-body text-center">
+
+                            <h5 class="card-title">
+                                Assignments
+                            </h5>
+
+                            <p class="card-number text-primary">
+                                5
+                            </p>
+
+                            <p class="text-secondary">
+                                Pending assignments
+                            </p>
+
+                            <button class="btn btn-primary">
+                                View Assignments
+                            </button>
+
+                        </div>
+
