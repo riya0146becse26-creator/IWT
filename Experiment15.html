@@ -1,0 +1,343 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Daily News Portal</title>
+
+    <style>
+
+        /* Universal Styling */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+            font-size: 1rem;
+        }
+
+        /* Header */
+        header {
+            background-color: #172b4d;
+            color: white;
+            padding: 2vh 4vw;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            font-size: 1rem;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background-color: #d62828;
+            padding: 1rem;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 1rem;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffe066;
+        }
+
+        /* Main Container */
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 2rem auto;
+        }
+
+        .section-title {
+            color: #172b4d;
+            font-size: 1.8rem;
+            margin-bottom: 1.2rem;
+            border-bottom: 3px solid #d62828;
+            padding-bottom: 0.5rem;
+        }
+
+        /* News Layout */
+        .news-layout {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 2rem;
+        }
+
+        /* News Cards */
+        .news-card {
+            background-color: white;
+            border-radius: 0.7rem;
+            margin-bottom: 1.5rem;
+            overflow: hidden;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+        }
+
+        .news-card img {
+            width: 100%;
+            height: 14rem;
+            object-fit: cover;
+        }
+
+        .news-content {
+            padding: 1.2rem;
+        }
+
+        .news-content h2 {
+            font-size: 1.4rem;
+            color: #172b4d;
+            margin-bottom: 0.7rem;
+        }
+
+        .news-content p {
+            font-size: 1rem;
+            line-height: 1.6;
+            color: #555;
+        }
+
+        .category {
+            color: #d62828;
+            font-size: 0.85rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            background-color: white;
+            padding: 1.2rem;
+            border-radius: 0.7rem;
+            height: fit-content;
+        }
+
+        .sidebar h2 {
+            color: #d62828;
+            margin-bottom: 1rem;
+        }
+
+        .sidebar ul {
+            list-style: none;
+        }
+
+        .sidebar li {
+            padding: 0.8rem 0;
+            border-bottom: 1px solid #ddd;
+            line-height: 1.5;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #172b4d;
+            color: white;
+            text-align: center;
+            padding: 2vh 1rem;
+            margin-top: 2rem;
+        }
+
+        /* TABLET BREAKPOINT */
+        @media (max-width: 900px) {
+
+            header h1 {
+                font-size: 2rem;
+            }
+
+            .news-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .sidebar {
+                width: 100%;
+            }
+        }
+
+        /* MOBILE BREAKPOINT */
+        @media (max-width: 600px) {
+
+            header {
+                padding: 3vh 3vw;
+            }
+
+            header h1 {
+                font-size: 1.6rem;
+            }
+
+            header p {
+                font-size: 0.85rem;
+            }
+
+            nav {
+                flex-direction: column;
+                align-items: center;
+                gap: 1rem;
+            }
+
+            .container {
+                width: 94%;
+            }
+
+            .section-title {
+                font-size: 1.4rem;
+            }
+
+            .news-card img {
+                height: 11rem;
+            }
+
+            .news-content h2 {
+                font-size: 1.15rem;
+            }
+
+            .news-content p {
+                font-size: 0.9rem;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>DAILY NEWS PORTAL</h1>
+        <p>Your Source of Latest News and Updates</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">World</a>
+        <a href="#">Sports</a>
+        <a href="#">Technology</a>
+        <a href="#">Entertainment</a>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+
+        <h2 class="section-title">Latest News</h2>
+
+        <div class="news-layout">
+
+            <!-- Main News Section -->
+            <main>
+
+                <!-- News 1 -->
+                <div class="news-card">
+
+                    <img
+                    src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=900"
+                    alt="Modern workplace">
+
+                    <div class="news-content">
+
+                        <div class="category">TECHNOLOGY</div>
+
+                        <h2>Technology is Changing the World</h2>
+
+                        <p>
+                            Modern technology is transforming
+                            education, communication and business.
+                            New innovations are making everyday
+                            life easier and faster.
+                        </p>
+
+                    </div>
+                </div>
+
+                <!-- News 2 -->
+                <div class="news-card">
+
+                    <img
+                    src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900"
+                    alt="Beautiful nature">
+
+                    <div class="news-content">
+
+                        <div class="category">ENVIRONMENT</div>
+
+                        <h2>Protecting Our Environment</h2>
+
+                        <p>
+                            Environmental awareness is important
+                            for a healthy future. Planting trees,
+                            saving water and reducing pollution
+                            can help protect our planet.
+                        </p>
+
+                    </div>
+                </div>
+
+                <!-- News 3 -->
+                <div class="news-card">
+
+                    <img
+                    src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=900"
+                    alt="Sports running event">
+
+                    <div class="news-content">
+
+                        <div class="category">SPORTS</div>
+
+                        <h2>Sports and Fitness Updates</h2>
+
+                        <p>
+                            Sports encourage teamwork,
+                            discipline and physical fitness.
+                            Young people are participating
+                            in different sporting activities.
+                        </p>
+
+                    </div>
+                </div>
+
+            </main>
+
+            <!-- Sidebar -->
+            <aside class="sidebar">
+
+                <h2>Trending News</h2>
+
+                <ul>
+                    <li>Latest Technology Updates</li>
+                    <li>World Environment News</li>
+                    <li>Upcoming Sports Events</li>
+                    <li>Education and Career Updates</li>
+                    <li>Entertainment Headlines</li>
+                </ul>
+
+            </aside>
+
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Daily News Portal. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
+```
