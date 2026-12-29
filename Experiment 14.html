@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Food Menu</title>
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <style>
+
+        /* Universal Styling */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff4e6;
+            padding: 20px;
+        }
+
+        /* Main Heading */
+        h1 {
+            text-align: center;
+            color: #d35400;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #555;
+            margin-bottom: 30px;
+        }
+
+        /* Food Menu Container */
+        .menu-container {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: stretch;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        /* Food Card */
+        .food-card {
+            background-color: white;
+            width: 280px;
+            flex: 1 1 250px;
+            max-width: 300px;
+            border: 2px solid #f0ad4e;
+            border-radius: 12px;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 4px 8px
+                        rgba(0, 0, 0, 0.15);
+        }
+
+        /* Food Image */
+        .food-card img {
+            width: 100%;
+            height: 170px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 12px;
+        }
+
+        .food-card h2 {
+            color: #a04000;
+            margin-bottom: 10px;
+        }
+
+        .food-card p {
+            color: #555;
+            margin-bottom: 12px;
+            line-height: 1.5;
+        }
+
+        .price {
+            color: #e67e22;
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 12px;
+        }
+
+        /* Button */
+        button {
+            background-color: #e67e22;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #a04000;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 600px) {
+
+            body {
+                padding: 12px;
+            }
+
+            .menu-container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .food-card {
+                width: 100%;
+                max-width: 400px;
+                flex: none;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Delicious Food Menu</h1>
+
+    <p class="subtitle">
+        Fresh, Tasty and Healthy Food
+    </p>
+
+    <div class="menu-container">
+
+        <!-- Food Item 1 -->
+        <div class="food-card">
+
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=500"
+                 alt="Pizza">
+
+            <h2>Cheese Pizza</h2>
+
+            <p>
+                Delicious pizza topped with
+                cheese and fresh vegetables.
+            </p>
+
+            <div class="price">₹199</div>
+
+            <button>Order Now</button>
+
+        </div>
+
+        <!-- Food Item 2 -->
+        <div class="food-card">
+
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500"
+                 alt="Burger">
+
+            <h2>Veg Burger</h2>
+
+            <p>
+                Tasty burger with crispy patty,
+                lettuce and fresh vegetables.
+            </p>
+
+            <div class="price">₹129</div>
+
+            <button>Order Now</button>
+
+        </div>
+
+        <!-- Food Item 3 -->
+        <div class="food-card">
+
+            <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=500"
+                 alt="Sandwich">
+
+            <h2>Grilled Sandwich</h2>
+
+            <p>
+                Fresh grilled sandwich filled
+                with vegetables and cheese.
+            </p>
+
+            <div class="price">₹99</div>
+
+            <button>Order Now</button>
+
+        </div>
+
+        <!-- Food Item 4 -->
+        <div class="food-card">
+
+            <img src="https://images.unsplash.com/photo-1576092768241-dec231879fc3?w=500"
+                 alt="Cold Drink">
+
+            <h2>Cold Drink</h2>
+
+            <p>
+                Refreshing chilled drink
+                to enjoy with your meal.
+            </p>
+
+            <div class="price">₹49</div>
+
+            <button>Order Now</button>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
+```
